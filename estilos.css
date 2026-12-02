@@ -1,0 +1,322 @@
+
+/*
+=================================================
+ARCHIVO CSS: ESTILOS.CSS
+Página web dedicada al pueblo de Frigiliana
+=================================================
+*/
+
+
+/* ==============================================
+   1. ESTILOS GENERALES
+   ============================================== */
+
+/*
+El selector * afecta a todos los elementos HTML.
+box-sizing facilita el cálculo de tamaños y espacios.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+/*
+body representa todo el cuerpo de la página.
+Aquí establecemos el tipo de letra, el color
+de fondo y el color general del texto.
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* ==============================================
+   2. CABECERA
+   ============================================== */
+
+/*
+header selecciona la cabecera de nuestra página.
+Utilizamos una imagen de fondo y un degradado
+para mejorar la lectura del texto.
+*/
+
+header {
+    background: linear-gradient(
+        rgba(0, 80, 110, 0.65),
+        rgba(0, 80, 110, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* Damos formato al título principal */
+
+header h1 {
+    font-size: 55px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+/* Damos formato al subtítulo */
+
+header p {
+    font-size: 21px;
+}
+
+
+/* ==============================================
+   3. MENÚ DE NAVEGACIÓN
+   ============================================== */
+
+/*
+nav selecciona el menú de navegación.
+*/
+
+nav {
+    background-color: #087e8b;
+    text-align: center;
+    padding: 15px;
+}
+
+/*
+nav a selecciona todos los enlaces del menú.
+*/
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/*
+:hover permite cambiar el aspecto cuando
+el usuario pasa el ratón por encima del enlace.
+*/
+
+nav a:hover {
+    color: #ffe08a;
+    text-decoration: underline;
+}
+
+
+/* ==============================================
+   4. CONTENIDO PRINCIPAL
+   ============================================== */
+
+/*
+main contiene todas las secciones principales.
+Le damos un ancho del 85% y centramos el contenido.
+*/
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/*
+section representa cada apartado de la página.
+Creamos tarjetas blancas con bordes redondeados
+y una pequeña sombra.
+*/
+
+section {
+    background-color: white;
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+}
+
+/*
+h2 selecciona los títulos de las secciones.
+*/
+
+h2 {
+    color: #087e8b;
+    border-bottom: 3px solid #e6b566;
+    padding-bottom: 10px;
+}
+
+
+/* ==============================================
+   5. IMÁGENES
+   ============================================== */
+
+/*
+Aplicamos los siguientes estilos a las imágenes
+que se encuentren dentro de una sección.
+*/
+
+section img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+
+/* ==============================================
+   6. TARJETAS DE LUGARES TURÍSTICOS
+   ============================================== */
+
+/*
+.contenedor selecciona el div que agrupa
+las tarjetas turísticas.
+
+display: flex permite colocar las tarjetas
+una al lado de otra.
+*/
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/*
+.tarjeta selecciona cada una de las tarjetas.
+*/
+
+.tarjeta {
+    background-color: #f5f1e8;
+    flex: 1;
+    min-width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    /* Añadimos un efecto de movimiento */
+    transition: transform 0.3s;
+}
+
+/*
+Cuando pasamos el ratón por una tarjeta,
+esta se desplaza ligeramente hacia arriba.
+*/
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+/* Ajustamos las imágenes de las tarjetas */
+
+.tarjeta img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Coloreamos los títulos de las tarjetas */
+
+.tarjeta h3 {
+    color: #087e8b;
+}
+
+
+/* ==============================================
+   7. LISTAS
+   ============================================== */
+
+/* Añadimos separación entre los elementos */
+
+li {
+    margin-bottom: 10px;
+}
+
+
+/* ==============================================
+   8. ENLACES
+   ============================================== */
+
+/*
+Damos aspecto de botón a los enlaces
+que se encuentran dentro de las secciones.
+*/
+
+section a {
+    display: inline-block;
+    background-color: #e6b566;
+    color: #333333;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Cambiamos el color al pasar el ratón */
+
+section a:hover {
+    background-color: #087e8b;
+    color: white;
+}
+
+
+/* ==============================================
+   9. PIE DE PÁGINA
+   ============================================== */
+
+/*
+footer representa la parte inferior de la web.
+*/
+
+footer {
+    background-color: #075563;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+
+/* ==============================================
+   10. DISEÑO RESPONSIVE
+   ============================================== */
+
+/*
+@media permite adaptar la página a pantallas pequeñas.
+En este caso, cuando la pantalla tenga 650 píxeles
+o menos, modificaremos algunos elementos.
+*/
+
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    /* Colocamos los enlaces del menú en vertical */
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    /* Las tarjetas aparecen una debajo de otra */
+
+    .contenedor {
+        flex-direction: column;
+    }
+
+}
+

@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Indicamos que utilizamos caracteres especiales del español -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptamos la página a móviles, tablets y ordenadores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparecerá en la pestaña del navegador -->
+    <title>Frigiliana - Pueblo de Málaga</title>
+
+    <!--
+    CONEXIÓN CON CSS:
+    La etiqueta link permite conectar el archivo HTML con el CSS.
+
+    rel="stylesheet" indica que es una hoja de estilos.
+    href="estilos.css" indica el nombre del archivo CSS.
+
+    IMPORTANTE:
+    Los dos archivos deben estar guardados en la misma carpeta.
+    -->
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- CABECERA PRINCIPAL DE LA PÁGINA -->
+    <header>
+        <h1>FRIGILIANA</h1>
+        <p>Un rincón blanco con encanto en la Axarquía malagueña</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <!-- Los enlaces permiten desplazarnos por las diferentes secciones -->
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#lugares">Lugares de interés</a>
+        <a href="#gastronomia">Gastronomía</a>
+        <a href="#ubicacion">Ubicación</a>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
+    <main>
+
+        <!-- PRIMERA SECCIÓN: PRESENTACIÓN -->
+        <section id="inicio">
+
+            <h2>Bienvenidos a Frigiliana</h2>
+
+            <!-- Insertamos una imagen utilizando la etiqueta img -->
+            <img
+                src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200"
+                alt="Paisaje mediterráneo">
+
+            <p>
+                Frigiliana es un precioso pueblo situado en la provincia
+                de Málaga, dentro de la comarca de la Axarquía.
+
+                Destaca por sus casas blancas, sus calles estrechas,
+                sus flores de colores y sus bonitas vistas a la montaña
+                y al mar Mediterráneo.
+            </p>
+
+            <p>
+                Es uno de los destinos turísticos más conocidos de
+                Andalucía y un lugar ideal para disfrutar de la
+                tranquilidad, la cultura y la naturaleza.
+            </p>
+
+        </section>
+
+        <!-- SEGUNDA SECCIÓN: HISTORIA -->
+        <section id="historia">
+
+            <h2>Historia de Frigiliana</h2>
+
+            <img
+                src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=1200"
+                alt="Arquitectura tradicional">
+
+            <p>
+                Frigiliana cuenta con una historia muy interesante,
+                en la que destacan las influencias árabes, cristianas
+                y judías.
+
+                Su casco histórico conserva numerosos elementos
+                de su pasado, especialmente en sus calles,
+                edificios y construcciones tradicionales.
+            </p>
+
+            <p>
+                Uno de sus mayores atractivos es el barrio morisco,
+                donde encontramos calles empedradas, fachadas
+                blancas y puertas llenas de color.
+            </p>
+
+        </section>
+
+        <!-- TERCERA SECCIÓN: LUGARES DE INTERÉS -->
+        <section id="lugares">
+
+            <h2>Lugares de interés turístico</h2>
+
+            <!-- Contenedor que agrupa las tres tarjetas -->
+            <div class="contenedor">
+
+                <!-- Primera tarjeta -->
+                <article class="tarjeta">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=800"
+                        alt="Calles mediterráneas">
+
+                    <h3>Casco histórico</h3>
+
+                    <p>
+                        Sus calles estrechas y sus casas blancas
+                        son uno de los principales atractivos
+                        del municipio.
+                    </p>
+
+                </article>
+
+                <!-- Segunda tarjeta -->
+                <article class="tarjeta">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=800"
+                        alt="Paisaje natural">
+
+                    <h3>Entorno natural</h3>
+
+                    <p>
+                        Sus alrededores ofrecen paisajes naturales,
+                        rutas de senderismo y vistas espectaculares.
+                    </p>
+
+                </article>
+
+                <!-- Tercera tarjeta -->
+                <article class="tarjeta">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+                        alt="Restaurante">
+
+                    <h3>Plaza de las Tres Culturas</h3>
+
+                    <p>
+                        Es uno de los espacios más conocidos
+                        del pueblo y un lugar donde se celebran
+                        diferentes actividades culturales.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CUARTA SECCIÓN: GASTRONOMÍA -->
+        <section id="gastronomia">
+
+            <h2>Gastronomía típica</h2>
+
+            <p>
+                La gastronomía de Frigiliana combina la tradición
+                andaluza con productos típicos de la zona.
+            </p>
+
+            <!-- Lista de productos gastronómicos -->
+            <ul>
+                <li>Miel de caña.</li>
+                <li>Platos tradicionales de la Axarquía.</li>
+                <li>Vino dulce de la comarca.</li>
+                <li>Frutas y productos de la huerta.</li>
+            </ul>
+
+        </section>
+
+        <!-- QUINTA SECCIÓN: UBICACIÓN -->
+        <section id="ubicacion">
+
+            <h2>¿Dónde se encuentra?</h2>
+
+            <p>
+                Frigiliana se encuentra en la provincia de Málaga,
+                a pocos kilómetros de Nerja y cerca de la costa
+                mediterránea.
+            </p>
+
+            <!-- Enlace externo a Google Maps -->
+            <a href="https://www.google.com/maps/search/Frigiliana+Malaga"
+               target="_blank">
+                Ver ubicación en Google Maps
+            </a>
+
+            <br><br>
+
+            <!-- Enlace a la página web oficial del municipio -->
+            <a href="https://www.frigiliana.es/"
+               target="_blank">
+                Visitar la web oficial de Frigiliana
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>Web turística de Frigiliana - Málaga</p>
+
+        <p>
+            Conoce Andalucía y descubre sus pueblos con encanto.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+
